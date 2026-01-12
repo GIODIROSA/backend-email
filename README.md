@@ -3,7 +3,7 @@
 Esqueleto base para APIs REST construidas con Node.js, TypeScript, Express y Prisma ORM.
 Diseñado con mejores prácticas, arquitectura escalable y documentación completa.
 
-## 📋 Descripción..
+## 📋 Descripción
 
 Este proyecto es un **skeleton/template** listo para usar que proporciona una base sólida para construir APIs REST profesionales. Incluye configuración completa de TypeScript, estructura de carpetas organizada, middlewares esenciales, sistema de logging, validaciones, y más.
 
